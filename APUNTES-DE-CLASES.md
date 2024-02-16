@@ -1,0 +1,13 @@
+CLASE 1:
+En la 1era clase el profesor Ismael Jimenez nos proyecto algunos conceptos básicos sobre el CIA Traid, estos conceptos son: confidencialidad, integridad y disponibilidad. Estos principios buscan proteger los datos de accesos no autorizados, modificaciones indebidas y pérdidas o interrupciones. Así como vimos el concepto de hacker, dicho concepto ha sido tergiversado por la cultura pop haciendonos creer que es algo malo cuando trata de un individuo que tiene curiosidad como funciona un sistema y lo aprende de tal manera que puedo lograr a modificar el funcionamiento con el cuál fue creado en algun momento. Así como vimos algunos tipos de Hackers tales como:
+Aquí tienes cinco tipos distintos de hackers:
+
+1. **Hackers de Sombrero Negro (Black Hat Hackers):** Estos son los hackers maliciosos que penetran en sistemas informáticos con fines ilegales, como robar información, causar daños o interrumpir servicios.
+
+2. **Hackers de Sombrero Blanco (White Hat Hackers):** Contrariamente a los hackers de sombrero negro, estos hackers utilizan sus habilidades para identificar vulnerabilidades en sistemas informáticos y redes con el objetivo de mejorar la seguridad. Suelen ser contratados por empresas u organizaciones para realizar pruebas de penetración ética o auditorías de seguridad.
+
+3. **Hackers de Sombrero Gris (Grey Hat Hackers):** Estos hackers no tienen intenciones puramente maliciosas como los hackers de sombrero negro, pero pueden realizar actividades cuestionables o ilegales con fines personales o por su propia ética. Por ejemplo, pueden penetrar en sistemas sin autorización pero no con intenciones dañinas, sino más bien para demostrar fallos de seguridad.
+
+4. **Hacktivistas:** Este tipo de hackers utiliza sus habilidades técnicas para promover causas sociales, políticas o éticas. Suelen realizar ataques cibernéticos contra empresas u organizaciones que consideran contrarias a sus creencias, con el objetivo de generar atención pública o causar interrupciones.
+
+5. **Script Kiddies:** Aunque no son técnicamente hackers en el sentido estricto, los script kiddies son individuos con conocimientos informáticos limitados que utilizan herramientas y scripts desarrollados por otros para realizar ataques cibernéticos. Suelen carecer de habilidades técnicas profundas y realizan acciones básicas como ataques de denegación de servicio (DDoS) o defacing de sitios web.
