@@ -9,3 +9,4 @@ docker pull bkimminich/juice-shop y posteriormente el comando docker run -d -p 3
 Una vez ejecutados los comandos, vemos que tenemos la siguiente dirección en nuestra pantalla
 ![image](https://github.com/ValeriaG29/Security_sec1_Val/assets/54336086/3f423303-1c32-4779-aab5-4124b2f4c024)
 bkimminich/juice-s
+Posteriormente abrimos nuestro navegador e ingresamos la siguiente dirección: localhost:3000/#/
