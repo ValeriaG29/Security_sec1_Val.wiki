@@ -1,5 +1,3 @@
-Realizar el hardening de un CentOS7 y validar su configuracion de seguridad con Wazuh
-
 
 Primero, con la direccion ip del objetivo revisamos los puertos que tiene vulnerables.
 
